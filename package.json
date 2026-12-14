@@ -2,7 +2,7 @@
   "name": "@elonehoo/is",
   "type": "module",
   "version": "0.0.5",
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "description": "Type check values",
   "author": "Elone Hoo <hi@elonehoo.me>",
   "license": "MIT",
@@ -30,17 +30,17 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.0.2",
     "@vitest/coverage-v8": "^5.1.2",
     "bumpp": "12.3.0",
-    "eslint": "10.16.0",
-    "pnpm": "12.26.0",
-    "rimraf": "6.1.4",
+    "eslint": "10.17.0",
+    "pnpm": "12.29.0",
+    "rimraf": "6.1.5",
     "tsup": "^9.0.0",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "unbuild": "3.6.1",
-    "vite": "8.4.1",
+    "vite": "8.4.3",
     "vitest": "5.1.2"
   }
 }
